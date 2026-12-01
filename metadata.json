@@ -1,0 +1,8 @@
+{
+  "name": "EINORT Business ERP",
+  "description": "Integrated retail ERP platform by EINORT SOLUTIONS for Point of Sale, Inventory, Purchases, Expenses, Staff Access, and Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
